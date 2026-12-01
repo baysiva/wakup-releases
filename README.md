@@ -251,6 +251,7 @@ EC:E7:60:3A:DB:8C:76:B5:05:8D:F8:02:80:B3:A1:8E:E1:61:42:E5:2F:99:4F:66:B4:03:4F
 
 | Version | Date | Points clés |
 | --- | --- | --- |
+| [**1.0.1**](https://github.com/baysiva/wakup-releases/releases/tag/v1.0.1) | 2026-12-02 | Correctifs : le sélecteur d'heure ne défile plus seul après un double appui rapide ; la séance respecte toujours la priorité de récupération annoncée (par exemple pas d'exercices de jambes quand WAKUP annonce un travail du haut du corps) |
 | [**1.0.0**](https://github.com/baysiva/wakup-releases/releases/tag/v1.0.0) | 2026-12-01 | Première version publique : réveil natif Android, défi calcul, 50 exercices, programmes débutant, intermédiaire et avancé, séance guidée, statistiques, séries et badges, fonctionnement hors ligne |
 
 Le détail de chaque version se trouve dans les [notes de version](https://github.com/baysiva/wakup-releases/releases).
